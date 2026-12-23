@@ -6,6 +6,14 @@ its supplement written jointly with E. Noether, followed by the bibliography and
 book reviews and books produced with Emmy Noether's participation. The edition is published as PDF and as editable
 LaTeX.
 
+**New on 23 December 2026: thirty-three papers, unstiffened and revoiced.** The English of the complete edition is accurate, but often stiff, and it does not always sound like Emmy Noether. Papers 1–16, 18–31, 33, 35 and 36 have been translated again from the German, so that her voice comes through; the meaning is the same. They stand beside the German in one linked book:
+[**PDF, 636 pages**](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-23/noether-selected-papers-1907-1930-german-english.pdf) ·
+[LaTeX (ZIP)](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-23/noether-selected-papers-1907-1930-german-english-latex.zip) ·
+[before and after, side by side](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-23/noether-before-and-after.pdf) ·
+[release](https://github.com/KokunoYumeto/emmy-noether/releases/tag/noether-selected-2026-12-23)
+
+The complete edition, papers 1–43 with the lectures and Kapferer's paper, still has the first English:
+
 [**Read the base text — PDF, 463 pages**](https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/01-noether-en-base.pdf) ·
 [Text with emendations — PDF, 468 pages](https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/04-noether-en-emendations.pdf) ·
 [All files of the edition](https://github.com/KokunoYumeto/emmy-noether-en/releases/tag/noether-en-2026-11-15-r2)
